@@ -1,0 +1,19 @@
+pasta-do-site/
+├── index.html
+├── index.tsx
+├── metadata.json
+├── App.tsx
+└── components/
+    ├── AnimatedSection.tsx
+    ├── Contact.tsx
+    ├── Footer.tsx
+    ├── Header.tsx
+    ├── Hero.tsx
+    ├── PixModal.tsx
+    ├── Promotions.tsx
+    ├── ServiceCard.tsx
+    ├── Services.tsx
+    ├── TestimonialCard.tsx
+    ├── Testimonials.tsx
+    ├── TikTokDivider.tsx
+    └── TikTokIcons.tsx
